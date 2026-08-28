@@ -1,8 +1,6 @@
 # Application Flows
 
-These diagrams describe the Booking Platform's architecture and its main runtime flows. They were moved out of the README to keep the front page concise.
-
-> **Edit these here in the wiki.** The repository's `docs/wiki/` copy is an automatic mirror — changes made there are overwritten on the next sync.
+These diagrams describe the Booking Platform's architecture and its main runtime flows. The request-flow sequences and event lifecycle were moved out of the README to keep the front page concise (the README keeps the top-level architecture diagram).
 
 ## Architecture
 
