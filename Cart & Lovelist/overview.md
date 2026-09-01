@@ -26,7 +26,7 @@ flowchart LR
     EV["Event Service"]
 
     FE -->|GraphQL + JWT| GW
-    GW -->|gRPC (JWT forwarded)| B
+    GW -->|gRPC, JWT forwarded| B
     B --> DB
     GW -.->|hydrate event field| EV
 ```
