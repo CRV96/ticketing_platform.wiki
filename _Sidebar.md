@@ -1,6 +1,6 @@
 ## Ticketing Platform Wiki
-[Home](Home) 
-[Installation](INSTALLATION)
+- [Home | ReadME](Home) 
+- [Installation](INSTALLATION)
 
 ### Architecture
 - [Architecture overview](architecture-overview)
