@@ -1,6 +1,6 @@
-## Booking Platform Wiki
-
-[Home](Home) · [Installation](INSTALLATION)
+## Ticketing Platform Wiki
+[Home](Home) 
+[Installation](INSTALLATION)
 
 ### Architecture
 - [Architecture overview](architecture-overview)
